@@ -1,0 +1,2 @@
+# Capsula-game
+nop
